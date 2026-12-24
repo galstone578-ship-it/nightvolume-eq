@@ -7,6 +7,8 @@ free presets here:
 - `LowVol-50dB.txt` + `LowVol-50dB-EasyEffects.json` for about 50 dB listening level
 - `Footsteps-Clear.txt` + `Footsteps-Clear-EasyEffects.json` for gaming, less boom, more footstep range
 - `Vocal-Clear.txt` + `Vocal-Clear-EasyEffects.json` for podcasts and voices, less mud, clearer speech
+- `Movie-Dialogue.txt` + `Movie-Dialogue-EasyEffects.json` for movies, dialogue louder, explosions less stupid loud
+- `Mic-Clear.txt` + `Mic-Clear-EasyEffects.json` for stream/discord mic, less boom, clearer voice
 - `low-volume-eq-curves.png` shows the low volume curve
 
 txt is for Equalizer APO + Peace GUI (windows), json is for EasyEffects (linux)
@@ -30,6 +32,12 @@ full low volume pack with 40/50/60 dB levels plus vocal and kick variants: https
 gaming footsteps pack: https://nightvolumeeq.gumroad.com/l/kospsd
 
 vocal clarity pack: https://nightvolumeeq.gumroad.com/l/axmkpx
+
+movie dialogue pack, free: https://nightvolumeeq.gumroad.com/l/yjdfy
+
+stream mic pack, free: https://nightvolumeeq.gumroad.com/l/xpniqv
+
+cs2 valorant footsteps pack: https://nightvolumeeq.gumroad.com/l/vclnrd
 
 bundle, all packs: https://nightvolumeeq.gumroad.com/l/zyjon
 
