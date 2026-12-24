@@ -327,7 +327,7 @@
         }
       },
       "mode": "IIR",
-      "num-bands": 2,
+      "num-bands": 5,
       "output-gain": 0.0,
       "pitch-left": 0.0,
       "pitch-right": 0.0,
