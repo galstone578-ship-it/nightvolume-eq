@@ -9,6 +9,7 @@ free presets here:
 - `Vocal-Clear.txt` + `Vocal-Clear-EasyEffects.json` for podcasts and voices, less mud, clearer speech
 - `Movie-Dialogue.txt` + `Movie-Dialogue-EasyEffects.json` for movies, dialogue louder, explosions less stupid loud
 - `Mic-Clear.txt` + `Mic-Clear-EasyEffects.json` for stream/discord mic, less boom, clearer voice
+-  `Apartment-Night.txt` + `Apartment-Night-EasyEffects.json` for speakers at night, less bass through walls, voices still clear
 - `low-volume-eq-curves.png` shows the low volume curve
 
 txt is for Equalizer APO + Peace GUI (windows), json is for EasyEffects (linux)
