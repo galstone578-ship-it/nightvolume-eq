@@ -39,5 +39,6 @@ free ones on gumroad too:
 - VOCAL CLARITY EQ - FREE: https://nightvolumeeq.gumroad.com/l/axmkpx
 - MOVIE DIALOGUE EQ - FREE: https://nightvolumeeq.gumroad.com/l/yjdfy
 - STREAM MIC EQ - FREE: https://nightvolumeeq.gumroad.com/l/xpniqv
+- APARTMENT NIGHT EQ - FREE: https://nightvolumeeq.gumroad.com/l/bsczh
 
 ![curves](low-volume-eq-curves.png)
