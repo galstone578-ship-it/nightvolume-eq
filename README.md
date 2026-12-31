@@ -42,3 +42,8 @@ free ones on gumroad too:
 - APARTMENT NIGHT EQ - FREE: https://nightvolumeeq.gumroad.com/l/bsczh
 
 ![curves](low-volume-eq-curves.png)
+
+## linux apps
+
+- yt-dlp gui for linux (appimage, $1.99, updates free for buyers): https://nightvolumeeq.gumroad.com/l/xgoxks
+- soundboard virtual mic for linux (appimage, $1.99, updates free for buyers): https://nightvolumeeq.gumroad.com/l/ecmqkt
