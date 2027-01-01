@@ -47,3 +47,10 @@ free ones on gumroad too:
 
 - yt-dlp gui for linux (appimage, $1.99, updates free for buyers): https://nightvolumeeq.gumroad.com/l/xgoxks
 - soundboard virtual mic for linux (appimage, $1.99, updates free for buyers): https://nightvolumeeq.gumroad.com/l/ecmqkt
+
+
+if u were looking for a yt-dlp gui for linux, that one is just paste a link and download video/audio as mp4/mp3, appimage so no install really. and the soundboard one is a soundboard virtual mic for linux, play sounds into discord / voice chat mic, needs pipewire or pulseaudio.
+
+to run an appimage: make it executable first (right click properties, or chmod +x the file), then just run it.
+
+updates are free for buyers and old versions stay downloadable too, except broken ones. if ur version works u dont have to update.
